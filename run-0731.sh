@@ -31,3 +31,13 @@ echo
 echo "==> Launching cluster..."
 ENV_FILE=.env.dspark.0731 COMPOSE_FILE=docker-compose.dspark.0731.yml \
   ./start-deepseek-v4-flash-dspark.sh
+
+# The start script's own "warmup" is a single 8-token greedy request, which
+# leaves the sampled spec-decode path and the chunked-prefill kernels
+# uncompiled -- they then JIT mid-flight on your first real IDE request and
+# stall it for minutes with no log output. Pay that cost here instead.
+# Skip with SKIP_WARMUP=1 if you just want the server up.
+if [ -z "${SKIP_WARMUP:-}" ]; then
+  echo
+  ./warmup-0731.sh
+fi
