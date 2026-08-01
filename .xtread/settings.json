@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(www.gigabyte.com)",
+      "WebFetch(developer.nvidia.com)",
+      "WebFetch(en.wikipedia.org)",
+      "WebFetch(www.fs.com)",
+      "Read(//home/sna/ai-projects/deepseek-v-4-flash-aiden-dspark/**)",
+      "WebFetch(github.com)",
+      "WebFetch(raw.githubusercontent.com)",
+      "Bash(git clone *)",
+      "Bash(diff *)",
+      "Bash(ls *)",
+      "Bash(du *)",
+      "Bash(ssh *)",
+      "Bash(grep *)",
+      "Bash(find *)",
+      "Bash(docker images)",
+      "Bash(./scripts/verify-overlay-sources.sh)",
+      "Bash(huggingface-cli *)",
+      "Bash(true)",
+      "Bash(python3 *)",
+      "Read(//home/sna/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-V4-Flash-DSpark/snapshots/62af8fffb2f7030cac4de2f0169f5b8d1101b646/**)",
+      "Read(//home/sna/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-V4-Flash/snapshots/**)",
+      "Bash(rm *)",
+      "Read(//home/sna/ai-projects/load-new-models/**)",
+      "Bash(sed *)"
+    ]
+  },
+  "$version": 3
+}
